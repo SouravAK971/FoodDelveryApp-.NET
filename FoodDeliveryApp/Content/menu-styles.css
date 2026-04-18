@@ -1,0 +1,312 @@
+
+:root {
+    --bg: #fbfcfd;
+    --surface: #ffffff;
+    --text: #0f172a;
+    --muted: #6b7280;
+    --accent: #ff6b4a;
+    --max-w: 1180px;
+    --radius: 10px;
+    --gap: 1rem;
+}
+
+/* ===== Reset / Base ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.45;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: 0;
+    background: transparent;
+}
+
+/* Site container (consistent with home) */
+.home-wrap, .container, main {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* ===== Header (match home exactly) ===== */
+header {
+    position: sticky;
+    top: 0;
+    background: var(--surface);
+    border-bottom: 1px solid #eee;
+    padding: 0.75rem 0;
+    z-index: 100;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--gap);
+    padding: 0 1rem;
+}
+
+.site-branding {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+}
+
+    .site-branding h1 {
+        font-size: 1.2rem;
+        font-weight: 800; /* same as Index */
+        font-family: Arial, Helvetica, sans-serif; /* ensure same font everywhere */
+        margin: 0;
+    }
+
+    .site-branding .tagline {
+        font-size: 0.85rem;
+        color: var(--muted);
+        margin: 0;
+    }
+
+/* Navigation (no animation, same pill look) */
+nav[aria-label="Main navigation"] {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+    nav[aria-label="Main navigation"] ul {
+        display: flex;
+        gap: 0.6rem;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        align-items: center;
+    }
+
+    nav[aria-label="Main navigation"] a {
+        padding: 0.5rem 0.85rem;
+        border-radius: 999px;
+        font-weight: 700;
+        color: var(--muted);
+    }
+
+        nav[aria-label="Main navigation"] a:hover,
+        nav[aria-label="Main navigation"] a:focus {
+            background: #fff0ee;
+            color: var(--accent);
+        }
+
+        nav[aria-label="Main navigation"] a.active,
+        nav[aria-label="Main navigation"] a[aria-current="page"] {
+            background: rgba(255, 107, 74, 0.08);
+            color: var(--accent);
+        }
+
+#logout {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+/* ===== Page headings ===== */
+main > h2 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin: 1rem 0 0.6rem;
+    color: var(--text);
+}
+
+.category h3 {
+    font-size: 1.05rem;
+    font-weight: 800;
+    margin: 0 0 0.6rem;
+    color: var(--text);
+}
+
+/* ===== Category grid ===== */
+.category {
+    margin: 1rem 0;
+}
+
+    .category .cards {
+        display: grid;
+        gap: 1rem;
+        grid-template-columns: 1fr; /* stacked on small screens */
+    }
+
+/* Responsive columns (same breakpoints as home) */
+@media (min-width: 640px) {
+    .category .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 960px) {
+    .category .cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.food-card {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    gap: 0.6rem;
+    background: var(--surface);
+    border-radius: var(--radius);
+    padding: 0.9rem;
+    box-shadow: 0 6px 18px rgba(16,24,40,0.05);
+    min-height: 240px;
+    overflow: hidden;
+    align-items: start;
+}
+
+    .food-card:hover {
+        box-shadow: 0 6px 22px rgba(16,24,40,0.06); 
+    }
+
+    /* Thumbnail (mobile full-width) */
+    .food-card img {
+        width: 100%;
+        height: 170px;
+        object-fit: cover;
+        border-radius: 10px;
+        display: block;
+    }
+
+    /* Top area: title + price */
+    .food-card .top,
+    .food-card h4 {
+        margin: 0;
+    }
+
+    .food-card h4 {
+        font-size: 1.02rem;
+        font-weight: 900;
+        color: var(--text);
+        line-height: 1.12;
+    }
+
+    .food-card .price {
+        font-weight: 900;
+        color: var(--accent);
+        margin-top: 0.08rem;
+        display: block;
+    }
+
+    .food-card .desc {
+        color: var(--muted);
+        font-size: 0.95rem;
+        line-height: 1.45;
+        margin-top: 0.35rem;
+        align-self: start;
+        overflow: hidden;
+    }
+        .food-card .actions button {
+            padding: 0.45rem 0.7rem;
+            border-radius: 8px;
+            font-weight: 800;
+            font-size: 0.95rem;
+        }
+
+            .food-card .actions button.add-to-cart {
+                background: var(--accent);
+                color: #fff;
+                border: 0;
+            }
+
+/* --- WIDER SCREENS: thumbnail left, content right with pinned actions --- */
+@media (min-width: 700px) {
+    .food-card {
+        grid-template-columns: 220px 1fr;
+        grid-template-rows: auto 1fr auto;
+        min-height: 160px;
+        align-items: stretch;
+    }
+        /* image spans the left column for the full height of the card */
+        .food-card img {
+            grid-row: 1 / span 3;
+            grid-column: 1;
+            height: 100%;
+            max-height: 180px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        /* put these elements in the right column */
+        .food-card h4,
+        .food-card .price,
+        .food-card .desc,
+        .food-card .actions {
+            grid-column: 2;
+            padding-left: 0.6rem;
+        }
+
+        /* ensure actions sit at the bottom-right of the card */
+        .food-card .actions {
+            align-self: end;
+            justify-self: end;
+            margin-top: 0;
+        }
+
+        /* description should start at top of its cell (not centered) */
+        .food-card .desc {
+            align-self: start;
+        }
+}
+
+/* ===== Footer ===== */
+footer {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+    border-top: 1px solid #f0f0f0;
+}
+
+/* ===== Small screen tweaks ===== */
+@media (max-width: 420px) {
+    .site-branding h1 {
+        font-size: 1rem;
+    }
+
+    .food-card img {
+        height: 150px;
+    }
+
+    main {
+        padding: 0.6rem;
+    }
+}
+
+/* ===== Print (simple) ===== */
+@media print {
+    header, footer, .food-card img, .food-card .actions {
+        display: none;
+    }
+
+    body {
+        background: #fff;
+        color: #000;
+    }
+}

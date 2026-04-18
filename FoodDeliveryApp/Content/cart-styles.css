@@ -1,0 +1,330 @@
+/* Content/simple-cart.css
+   Simple, consistent stylesheet for Cart page
+   Matches simple-home.css / simple-menu.css visuals (no animations)
+*/
+
+/* Theme variables (same as home/menu) */
+:root {
+    --bg: #fbfcfd;
+    --surface: #ffffff;
+    --text: #0f172a;
+    --muted: #6b7280;
+    --accent: #ff6b4a;
+    --max-w: 1180px;
+    --radius: 10px;
+    --gap: 1rem;
+}
+
+/* ===== Reset / Base ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.45;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: 0;
+    background: transparent;
+}
+
+/* site container */
+.home-wrap, .container, main {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* ===== Header (same as home/menu) ===== */
+header {
+    position: sticky;
+    top: 0;
+    background: var(--surface);
+    border-bottom: 1px solid #eee;
+    padding: 0.75rem 0;
+    z-index: 100;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--gap);
+    padding: 0 1rem;
+}
+
+.site-branding {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+}
+
+    .site-branding h1 {
+        font-size: 1.2rem;
+        font-weight: 800; /* same as Index */
+        font-family: Arial, Helvetica, sans-serif; /* ensure same font everywhere */
+        margin: 0;
+    }
+
+    .site-branding .tagline {
+        font-size: 0.85rem;
+        color: var(--muted);
+        margin: 0;
+    }
+
+nav[aria-label="Main navigation"] ul {
+    display: flex;
+    gap: 0.6rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+nav[aria-label="Main navigation"] a {
+    padding: 0.5rem 0.85rem;
+    border-radius: 999px;
+    font-weight: 700;
+    color: var(--muted);
+}
+
+    nav[aria-label="Main navigation"] a:hover, nav[aria-label="Main navigation"] a:focus {
+        background: #fff0ee;
+        color: var(--accent);
+    }
+
+#logout {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+/* ===== Page heading ===== */
+main > h2 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin: 1rem 0 0.6rem;
+    color: var(--text);
+}
+
+/* ===== Cart table wrapper (responsive) ===== */
+.cart-table-wrapper {
+    margin-top: 0.5rem;
+    overflow-x: auto; /* allow horizontal scroll on small screens */
+}
+
+/* ===== Cart table ===== */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--surface);
+    border-radius: var(--radius);
+    overflow: hidden; /* round corners */
+    box-shadow: 0 6px 18px rgba(16,24,40,0.05);
+}
+
+    /* caption */
+    .cart-table caption {
+        text-align: left;
+        padding: 0.9rem 1rem;
+        font-weight: 800;
+        color: var(--text);
+        caption-side: top;
+    }
+
+    /* header cells */
+    .cart-table thead th {
+        text-align: left;
+        padding: 0.75rem 1rem;
+        font-size: 0.95rem;
+        color: var(--muted);
+        border-bottom: 1px solid #f0f0f0;
+        font-weight: 700;
+    }
+
+    /* body cells */
+    .cart-table tbody td {
+        padding: 0.8rem 1rem;
+        vertical-align: middle;
+        border-bottom: 1px solid #f7f7f7;
+        font-size: 0.95rem;
+        color: var(--text);
+    }
+
+    /* last row remove border */
+    .cart-table tbody tr:last-child td {
+        border-bottom: 0;
+    }
+
+/* item column: name + meta */
+.cart-item .item-name {
+    display: block;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.cart-item .item-meta {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+/* qty input */
+.cart-qty input[type="number"] {
+    width: 64px;
+    padding: 6px 8px;
+    border: 1px solid #e6e6e6;
+    border-radius: 8px;
+    background: var(--surface);
+    font-size: 1rem;
+}
+
+/* price, subtotal: align right for clarity */
+.cart-price,
+.cart-subtotal,
+.total-value {
+    text-align: right;
+    white-space: nowrap;
+    font-weight: 700;
+    color: var(--text);
+}
+
+/* actions column (remove button) */
+.cart-actions {
+    text-align: center;
+}
+
+    .cart-actions .remove-item {
+        padding: 6px 10px;
+        border-radius: 8px;
+        background: transparent;
+        border: 1px solid #eee;
+        font-weight: 700;
+        color: var(--text);
+    }
+
+/* ===== Table footer: totals ===== */
+.cart-table tfoot td {
+    padding: 0.9rem 1rem;
+    font-weight: 800;
+    border-top: 1px solid #f0f0f0;
+    background: transparent;
+}
+
+.total-label {
+    text-align: left;
+    color: var(--muted);
+}
+
+.total-value {
+    text-align: right;
+    color: var(--text);
+}
+
+/* ===== Actions row (below table) ===== */
+.cart-actions-row {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+    justify-content: flex-end;
+    margin-top: 1rem;
+    padding: 0 1rem 1rem 1rem;
+}
+
+/* primary checkout button (match site) */
+.btn-checkout {
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 800;
+    border: 0;
+}
+
+/* secondary button (continue shopping) */
+.btn-secondary {
+    padding: 0.55rem 0.9rem;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid #f0f0f0;
+    font-weight: 700;
+}
+
+/* ===== Accessibility focus (simple) ===== */
+input:focus, button:focus, a:focus {
+    outline: 3px solid rgba(255, 107, 74, 0.12);
+    outline-offset: 2px;
+    border-radius: 6px;
+}
+
+/* ===== Responsive tweaks ===== */
+@media (max-width: 640px) {
+    .cart-actions-row {
+        justify-content: stretch;
+        flex-direction: column-reverse;
+        gap: 0.6rem;
+    }
+
+    .btn-checkout {
+        width: 100%;
+        text-align: center;
+    }
+
+    .btn-secondary {
+        width: 100%;
+        text-align: center;
+    }
+
+    .cart-qty input[type="number"] {
+        width: 100%;
+        max-width: 140px;
+    }
+}
+
+/* small screens: slightly smaller paddings */
+@media (max-width: 420px) {
+    .cart-table thead th, .cart-table tbody td, .cart-table tfoot td {
+        padding: 0.6rem 0.75rem;
+    }
+
+    .cart-table caption {
+        padding: 0.6rem 0.75rem;
+    }
+
+    .cart-qty input[type="number"] {
+        width: 90px;
+    }
+}
+
+/* ===== Print (simple) ===== */
+@media print {
+    header, footer, .cart-actions-row, .remove-item {
+        display: none;
+    }
+
+    body {
+        background: #fff;
+        color: #000;
+    }
+}

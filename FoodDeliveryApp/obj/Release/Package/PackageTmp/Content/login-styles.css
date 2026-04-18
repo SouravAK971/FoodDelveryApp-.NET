@@ -1,0 +1,197 @@
+﻿/* Content/simple-login.css
+   Login page styling — consistent with FoodHouse simple theme
+   - same variables, typography and header as other pages
+   - no transforms/transitions that cause bouncy effects
+*/
+
+:root {
+    --bg: #fbfcfd;
+    --surface: #ffffff;
+    --text: #0f172a;
+    --muted: #6b7280;
+    --accent: #ff6b4a;
+    --accent-dark: #e65a34;
+    --radius: 10px;
+}
+
+/* Reset / base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif; /* same stack as site */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* center page content */
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* header — white surface, subtle border like other pages */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: var(--surface);
+    padding: 14px 20px;
+    border-bottom: 1px solid rgba(15,23,42,0.04);
+    z-index: 1000;
+}
+
+    /* brand typography consistent with site */
+    .header h1 {
+        font-size: 20px;
+        color: var(--text);
+        margin-bottom: 4px;
+        font-weight: 800; /* matches Index */
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .header p {
+        color: var(--muted);
+        font-size: 13px;
+        margin: 0;
+    }
+
+/* card container */
+.container {
+    background: var(--surface);
+    padding: 32px;
+    border-radius: var(--radius);
+    box-shadow: 0 8px 20px rgba(16,24,40,0.04); /* subtle, consistent */
+    width: 100%;
+    max-width: 520px;
+    margin-top: 84px; /* leave room for fixed header */
+}
+
+/* heading */
+h2 {
+    text-align: center;
+    color: var(--text);
+    margin-bottom: 22px;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+/* form layout */
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text);
+    font-weight: 700;
+    font-size: 13px;
+}
+
+/* inputs */
+.form-control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid rgba(15,23,42,0.08);
+    border-radius: 8px;
+    font-size: 14px;
+    background: var(--surface);
+    color: var(--text);
+    /* no heavy transition or transform */
+}
+
+    .form-control:focus {
+        outline: none;
+        border-color: var(--accent-dark);
+        box-shadow: 0 0 0 4px rgba(230,90,52,0.06);
+    }
+
+/* primary button — solid accent, no translate on hover */
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    /* no transform/animated lift */
+}
+
+    .btn-login:hover,
+    .btn-login:focus {
+        background: var(--accent-dark);
+        outline: none;
+    }
+
+/* register link */
+.register-link {
+    text-align: center;
+    margin-top: 14px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+    .register-link a {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 700;
+    }
+
+        .register-link a:hover {
+            text-decoration: underline;
+        }
+
+/* message boxes */
+.message {
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.message-success {
+    background: #eaf7ef;
+    color: #0f5132;
+    border: 1px solid #c7eed1;
+}
+
+.message-error {
+    background: #fbeaea;
+    color: #7a1a1f;
+    border: 1px solid #f3c6c9;
+}
+
+/* small screens */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+        max-width: 420px;
+        margin-top: 80px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .header {
+        padding: 12px 14px;
+    }
+
+        .header h1 {
+            font-size: 18px;
+        }
+}

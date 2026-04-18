@@ -1,0 +1,6 @@
+C:\Users\KP\source\repos\FoodDelivery.DAL\bin\Release\FoodDelivery.DAL.dll
+C:\Users\KP\source\repos\FoodDelivery.DAL\bin\Release\FoodDelivery.DAL.pdb
+C:\Users\KP\source\repos\FoodDelivery.DAL\obj\Release\FoodDelivery.DAL.csproj.AssemblyReference.cache
+C:\Users\KP\source\repos\FoodDelivery.DAL\obj\Release\FoodDelivery.DAL.csproj.CoreCompileInputs.cache
+C:\Users\KP\source\repos\FoodDelivery.DAL\obj\Release\FoodDelivery.DAL.dll
+C:\Users\KP\source\repos\FoodDelivery.DAL\obj\Release\FoodDelivery.DAL.pdb

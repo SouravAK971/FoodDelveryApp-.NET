@@ -1,0 +1,452 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|c:\\users\\acer\\downloads\\repos\\repos\\fooddeliveryapproot\\fooddeliveryapp\\content\\login-styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:content\\login-styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\content\\register-styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:content\\register-styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\checkout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:checkout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\checkout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:checkout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\loginservice.svc||{FB9167C9-D3B8-4EDA-8083-9AF6B6F6DA62}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:loginservice.svc||{FB9167C9-D3B8-4EDA-8083-9AF6B6F6DA62}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\content\\menu-styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:content\\menu-styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\content\\home-styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:content\\home-styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\service\\contracts\\iloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:service\\contracts\\iloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\service\\contracts\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:service\\contracts\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\inetpub\\FoodHouse\\Web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\menu.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:menu.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\cart.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:cart.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\logout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:logout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\menu.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:menu.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\ordersgraph.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:ordersgraph.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\cart.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:cart.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\app_code\\authbasepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:app_code\\authbasepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\ordersgraph.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BAFACA-B3E0-4A42-AFBF-D40EB87A9E8D}|FoodDeliveryApp.csproj|solutionrelative:ordersgraph.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KP\\source\\repos\\FoodDelivery.DAL\\ErrorLogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KP\\source\\repos\\FoodDelivery.DAL\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|c:\\users\\acer\\downloads\\repos\\repos\\fooddelivery.dal\\sqldal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "register.aspx",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\register.aspx",
+              "RelativeDocumentMoniker": "register.aspx",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\register.aspx",
+              "RelativeToolTip": "register.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-12T04:58:35.601Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ILoginService.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\Service\\Contracts\\ILoginService.cs",
+              "RelativeDocumentMoniker": "Service\\Contracts\\ILoginService.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\Service\\Contracts\\ILoginService.cs",
+              "RelativeToolTip": "Service\\Contracts\\ILoginService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T07:01:00.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAHgAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-12T07:50:23.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginService.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\Service\\Contracts\\LoginService.cs",
+              "RelativeDocumentMoniker": "Service\\Contracts\\LoginService.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\Service\\Contracts\\LoginService.cs",
+              "RelativeToolTip": "Service\\Contracts\\LoginService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T07:02:13.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginService.svc",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\LoginService.svc",
+              "RelativeDocumentMoniker": "LoginService.svc",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\LoginService.svc",
+              "RelativeToolTip": "LoginService.svc",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003504|",
+              "WhenOpened": "2025-12-15T06:15:03.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "login.aspx",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\login.aspx",
+              "RelativeDocumentMoniker": "login.aspx",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\login.aspx",
+              "RelativeToolTip": "login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-15T07:39:28.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SqlDal.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\FoodDelivery.DAL\\SqlDal.cs",
+              "RelativeDocumentMoniker": "FoodDelivery.DAL\\SqlDal.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\FoodDelivery.DAL\\SqlDal.cs",
+              "RelativeToolTip": "FoodDelivery.DAL\\SqlDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T06:00:48.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "login-styles.css",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\Content\\login-styles.css",
+              "RelativeDocumentMoniker": "Content\\login-styles.css",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\Content\\login-styles.css",
+              "RelativeToolTip": "Content\\login-styles.css",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAAAMUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-23T11:22:33.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "register-styles.css",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\Content\\register-styles.css",
+              "RelativeDocumentMoniker": "Content\\register-styles.css",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\Content\\register-styles.css",
+              "RelativeToolTip": "Content\\register-styles.css",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-18T06:26:38.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "checkout.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\checkout.aspx.cs",
+              "RelativeDocumentMoniker": "checkout.aspx.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\checkout.aspx.cs",
+              "RelativeToolTip": "checkout.aspx.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAArwCsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T07:07:58.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "home-styles.css",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\Content\\home-styles.css",
+              "RelativeDocumentMoniker": "Content\\home-styles.css",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\Content\\home-styles.css",
+              "RelativeToolTip": "Content\\home-styles.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-30T06:17:22.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "checkout.aspx",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\checkout.aspx",
+              "RelativeDocumentMoniker": "checkout.aspx",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\checkout.aspx",
+              "RelativeToolTip": "checkout.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-14T07:42:04.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\login.aspx.cs",
+              "RelativeDocumentMoniker": "login.aspx.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\login.aspx.cs",
+              "RelativeToolTip": "login.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T10:30:37.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "index.aspx",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\index.aspx",
+              "RelativeDocumentMoniker": "index.aspx",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\index.aspx",
+              "RelativeToolTip": "index.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-13T10:55:27.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "menu-styles.css",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\Content\\menu-styles.css",
+              "RelativeDocumentMoniker": "Content\\menu-styles.css",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\Content\\menu-styles.css",
+              "RelativeToolTip": "Content\\menu-styles.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-30T07:35:18.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\inetpub\\FoodHouse\\Web.config",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\inetpub\\FoodHouse\\Web.config",
+              "ToolTip": "C:\\inetpub\\FoodHouse\\Web.config",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\inetpub\\FoodHouse\\Web.config",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-15T08:04:52.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "menu.aspx",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\menu.aspx",
+              "RelativeDocumentMoniker": "menu.aspx",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\menu.aspx",
+              "RelativeToolTip": "menu.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-11T16:33:59.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "logout.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\logout.aspx.cs",
+              "RelativeDocumentMoniker": "logout.aspx.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\logout.aspx.cs",
+              "RelativeToolTip": "logout.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T11:09:31.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "cart.aspx",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\cart.aspx",
+              "RelativeDocumentMoniker": "cart.aspx",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\cart.aspx",
+              "RelativeToolTip": "cart.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-11T09:22:05.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "menu.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\menu.aspx.cs",
+              "RelativeDocumentMoniker": "menu.aspx.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\menu.aspx.cs",
+              "RelativeToolTip": "menu.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:34:02.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ErrorLogger.cs",
+              "DocumentMoniker": "C:\\Users\\KP\\source\\repos\\FoodDelivery.DAL\\ErrorLogger.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\KP\\source\\repos\\FoodDelivery.DAL\\ErrorLogger.cs",
+              "ToolTip": "C:\\Users\\KP\\source\\repos\\FoodDelivery.DAL\\ErrorLogger.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\KP\\source\\repos\\FoodDelivery.DAL\\ErrorLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T07:34:43.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ordersGraph.aspx",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\ordersGraph.aspx",
+              "RelativeDocumentMoniker": "ordersGraph.aspx",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\ordersGraph.aspx",
+              "RelativeToolTip": "ordersGraph.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-13T07:53:56.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "cart.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\cart.aspx.cs",
+              "RelativeDocumentMoniker": "cart.aspx.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\cart.aspx.cs",
+              "RelativeToolTip": "cart.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:33:45.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AuthBasePage.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\App_Code\\AuthBasePage.cs",
+              "RelativeDocumentMoniker": "App_Code\\AuthBasePage.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\App_Code\\AuthBasePage.cs",
+              "RelativeToolTip": "App_Code\\AuthBasePage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:00:08.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "index.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\index.aspx.cs",
+              "RelativeDocumentMoniker": "index.aspx.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\index.aspx.cs",
+              "RelativeToolTip": "index.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T07:28:13.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ordersGraph.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\ordersGraph.aspx.cs",
+              "RelativeDocumentMoniker": "ordersGraph.aspx.cs",
+              "ToolTip": "C:\\Users\\Acer\\Downloads\\repos\\repos\\FoodDeliveryAppRoot\\FoodDeliveryApp\\ordersGraph.aspx.cs",
+              "RelativeToolTip": "ordersGraph.aspx.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T07:54:51.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\KP\\source\\repos\\FoodDelivery.DAL\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\KP\\source\\repos\\FoodDelivery.DAL\\Class1.cs",
+              "ToolTip": "C:\\Users\\KP\\source\\repos\\FoodDelivery.DAL\\Class1.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\KP\\source\\repos\\FoodDelivery.DAL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T05:45:22.241Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

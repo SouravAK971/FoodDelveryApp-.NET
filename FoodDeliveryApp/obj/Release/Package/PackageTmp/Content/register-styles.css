@@ -1,0 +1,188 @@
+﻿/* register-simple.css — colors/contrast adjusted to match FoodHouse simple theme */
+
+/* theme variables (same tokens used across site) */
+:root {
+    --bg: #fbfcfd;
+    --surface: #ffffff;
+    --text: #0f172a;
+    --muted: #6b7280;
+    --accent: #ff6b4a;
+    --accent-dark: #e65a34;
+    --radius: 10px;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif; /* same family as other pages */
+    background: var(--bg); /* consistent page background */
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* header - white surface like other pages */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: var(--surface);
+    padding: 14px 20px;
+    border-bottom: 1px solid rgba(15, 23, 42, 0.04);
+    z-index: 1000;
+}
+
+    /* brand typography consistent with site */
+    .header h1 {
+        font-size: 20px;
+        color: var(--text);
+        margin-bottom: 4px;
+        font-weight: 800; /* matches Home heading weight */
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .header p {
+        color: var(--muted);
+        font-size: 13px;
+        margin: 0;
+    }
+
+/* card container — simpler shadow, white surface */
+.container {
+    background: var(--surface);
+    padding: 32px;
+    border-radius: var(--radius);
+    box-shadow: 0 8px 20px rgba(16,24,40,0.04); /* subtle, consistent shadow */
+    width: 100%;
+    max-width: 520px;
+    margin-top: 84px; /* room for fixed header */
+}
+
+/* headings */
+h2 {
+    text-align: center;
+    color: var(--text);
+    margin-bottom: 22px;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+/* form groups */
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text);
+    font-weight: 700;
+    font-size: 13px;
+}
+
+/* inputs */
+.form-control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid rgba(15,23,42,0.08);
+    border-radius: 8px;
+    font-size: 14px;
+    background: var(--surface);
+    color: var(--text);
+}
+
+    /* focus ring (accessible, subtle) */
+    .form-control:focus {
+        outline: none;
+        border-color: var(--accent-dark);
+        box-shadow: 0 0 0 4px rgba(230,90,52,0.06);
+    }
+
+/* primary button — solid accent, no translate/animation */
+.btn-register {
+    width: 100%;
+    padding: 12px;
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    /* no transform/transition for calm, consistent UI */
+}
+
+    /* hover/focus uses solid darker accent for contrast */
+    .btn-register:hover,
+    .btn-register:focus {
+        background: var(--accent-dark);
+        outline: none;
+    }
+
+/* login link (subtle) */
+.login-link {
+    text-align: center;
+    margin-top: 14px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+    .login-link a {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 700;
+    }
+
+        .login-link a:hover {
+            text-decoration: underline;
+        }
+
+/* messages */
+.message {
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.message-success {
+    background: #eaf7ef;
+    color: #0f5132;
+    border: 1px solid #c7eed1;
+}
+
+.message-error {
+    background: #fbeaea;
+    color: #7a1a1f;
+    border: 1px solid #f3c6c9;
+}
+
+/* small screens tweak */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+        max-width: 420px;
+        margin-top: 80px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .header {
+        padding: 12px 14px;
+    }
+
+        .header h1 {
+            font-size: 18px;
+        }
+}

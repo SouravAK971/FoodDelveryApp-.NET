@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FoodDelivery.DAL/FoodDelivery.DAL.csproj" Id="1aa009f7-2595-4e75-83c9-df0bb281f99e" />
+  <Project Path="FoodDeliveryApp.csproj" Id="37bafaca-b3e0-4a42-afbf-d40eb87a9e8d" />
+</Solution>
